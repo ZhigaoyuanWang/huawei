@@ -138,7 +138,7 @@ dependencies:
       - fonttools==4.57.0
       - fqdn==1.5.1
       - frozenlist==1.5.0
-      - fsspec==2025.10.0
+      - fsspec==2025.3.0
       - ftfy==6.3.1
       - gguf==0.17.1
       - gitdb==4.0.12
